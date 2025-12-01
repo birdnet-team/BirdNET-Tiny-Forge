@@ -58,9 +58,9 @@ poetry install
 
 ## Prepare your data
 ### Xenocanto
-If using [xeno-canto](https://xeno-canto.com) data to train your network, please make sure to review its [terms](https://xeno-canto.org/about/terms) to check your usage is compatible with them.
+If using [xeno-canto](https://xeno-canto.org) data to train your network, please make sure to review its [terms](https://xeno-canto.org/about/terms) to check your usage is compatible with them.
 
-- Please create an account on https://xeno-canto.com, which grants you the API key we will use to download bird recordings to train our network.
+- Please create an account on https://xeno-canto.org, which grants you the API key we will use to download bird recordings to train our network.
 
 - Create a `species.txt` file, where each line contains the scientific name of a species you want to train on.
 
